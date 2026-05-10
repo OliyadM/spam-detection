@@ -1,0 +1,9 @@
+spam.csv
+dataset_cleaned.csv
+model.pkl
+tfidf.pkl
+*.png
+__pycache__/
+*.pyc
+.env
+
